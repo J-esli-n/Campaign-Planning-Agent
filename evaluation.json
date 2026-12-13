@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "campaigns_evaluated": 2,
+  "campaigns_passed": 2,
+  "reports": [
+    {
+      "campaign_id": "retailer",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "campaign_id": "software",
+      "passed": true,
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "campaigns": [
+    {
+      "campaign_id": "retailer",
+      "budget": 1000,
+      "primary_metric": "cost_per_fulfilled_order",
+      "primary_direction": "lower",
+      "protected_metric": "return_rate",
+      "protected_limit": 0.08,
+      "protected_direction": "lower",
+      "minimum_sample_size": 100
+    },
+    {
+      "campaign_id": "software",
+      "budget": 500,
+      "primary_metric": "qualified_downloads",
+      "primary_direction": "higher",
+      "protected_metric": "cost_per_download",
+      "protected_limit": 12,
+      "protected_direction": "lower",
+      "minimum_sample_size": 50
+    }
+  ],
+  "performance": [
+    {
+      "campaign_id": "retailer",
+      "ad_id": "ad-a",
+      "placement": "feed",
+      "creative_id": "creative-a",
+      "primary_value": 20,
+      "protected_value": 0.05,
+      "sample_size": 500
+    },
+    {
+      "campaign_id": "retailer",
+      "ad_id": "ad-b",
+      "placement": "stories",
+      "creative_id": "creative-b",
+      "primary_value": 25,
+      "protected_value": 0.07,
+      "sample_size": 400
+    },
+    {
+      "campaign_id": "software",
+      "ad_id": "ad-c",
+      "placement": "search",
+      "creative_id": "creative-c",
+      "primary_value": 150,
+      "protected_value": 10,
+      "sample_size": 300
+    },
+    {
+      "campaign_id": "software",
+      "ad_id": "ad-d",
+      "placement": "display",
+      "creative_id": "creative-d",
+      "primary_value": 120,
+      "protected_value": 14,
+      "sample_size": 200
+    }
+  ],
+  "creatives": [
+    {
+      "campaign_id": "retailer",
+      "ad_id": "ad-a",
+      "creative_id": "creative-a",
+      "format": "image",
+      "copy": "Current retailer creative",
+      "comparison_available": true
+    },
+    {
+      "campaign_id": "software",
+      "ad_id": "ad-c",
+      "creative_id": "creative-c",
+      "format": "video",
+      "copy": "Current software creative",
+      "comparison_available": false
+    }
+  ]
+}
